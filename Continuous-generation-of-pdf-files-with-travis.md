@@ -24,4 +24,4 @@ Change the options in the .travis.yml file:
     secure: ....
 ```
 ## Step 5
-Don't panic, wait for the build to go through and it should work.
+Don't panic, wait for the build to go through and check your releases page!
